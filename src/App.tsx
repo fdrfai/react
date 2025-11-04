@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, memo } from "react";
+import React, { lazy, Suspense } from "react";
 import type { Product } from "./types/Product";
 import { PRODUCTS } from "./data/ProductData";
 // import ProductDetailPage from "./pages/ProductDetailPage";
